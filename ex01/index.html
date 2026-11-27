@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 01: Trang thơ "Bốn mùa"</title>
+  <style>
+    :root {
+      --nen-khung: #FFFDE7;
+      --vien: #9E9E9E;
+      --nen-tieu-de: #FFD9E6;
+      --do: #D40000;
+      --xanh: #0033CC;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+    }
+
+    article {
+      width: 640px;
+      max-width: 100%;
+      box-sizing: border-box;
+      background: var(--nen-khung);
+      border: 1px solid var(--vien);
+      text-align: center;
+      font-style: italic;
+      padding-bottom: 8px;
+    }
+
+    h1 {
+      margin: 16px 16px 8px;
+      padding: 10px 0;
+      background: var(--nen-tieu-de);
+      color: var(--do);
+      font-weight: bold;
+      font-style: normal;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    p {
+      margin: 14px 0;
+      line-height: 1.6;
+    }
+
+    .xanh { color: var(--xanh); }
+    .do   { color: var(--do); }
+
+    hr {
+      width: 55%;
+      margin: 0 auto;
+      border: 0;
+      border-top: 1px solid var(--xanh);
+    }
+  </style>
+</head>
+<body>
+  <article>
+    <h1>Bốn mùa</h1>
+
+    <p class="xanh">
+      Xuân về hoa nở khắp trời<br>
+      Hạ sang nắng cháy rạng ngời phố quen<br>
+      Thu về lá rụng bên thềm
+    </p>
+
+    <hr>
+
+    <p class="do">
+      Đông sang gió lạnh bên em đợi chờ<br>
+      Bốn mùa là bốn giấc mơ<br>
+      Thời gian đi mãi ta chờ đợi ai
+    </p>
+
+    <hr>
+
+    <p class="xanh">
+      Một năm rồi lại một năm<br>
+      Vẫn còn câu hát thì thầm quê hương<br>
+      Chờ xuân nắng mới soi đường
+    </p>
+  </article>
+</body>
+</html>
