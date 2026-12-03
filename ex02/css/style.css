@@ -1,0 +1,66 @@
+
+/* Khung quảng cáo */
+.container {
+    max-width: 820px;
+    margin: 30px auto;
+    padding: 28px 36px;
+
+    background: linear-gradient(
+        160deg,
+        #C9A227,
+        #A8861B
+    );
+
+    color: #FFFFFF;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Tiêu đề trích dẫn */
+h2 {
+    color: #FFFFFF;
+    font-size: 26px;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Ảnh Trường Thành */
+.anh-noi {
+    width: 260px;
+    float: right;
+    margin: 0 0 14px 18px;
+
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 4px;
+}
+
+/* Nội dung văn bản */
+.content p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Xóa float */
+.clear {
+    clear: both;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media screen and (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        margin: 10px auto;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
