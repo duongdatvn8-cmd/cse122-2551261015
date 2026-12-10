@@ -1,0 +1,184 @@
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Cuộn mượt khi bấm liên kết neo (#tinh-yeu, #top, ...) */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 24px 0;
+  background: #E8EEF7;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+}
+
+a:focus-visible {
+  outline: 2px solid #1668C1;
+  outline-offset: 2px;
+}
+
+/* ===== Trang ===== */
+.trang {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #FFFFFF;
+}
+
+/* ===== Tiêu đề trang ===== */
+header {
+  padding: 10px 12px 8px;
+  border-bottom: 2px solid #1668C1;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1668C1;
+}
+
+/* ===== Bố cục: Sidebar Menu + Nội dung chính (210px 1fr) ===== */
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+}
+
+/* ===== Menu dọc bên trái ===== */
+nav {
+  background: #F4F7FC;
+  border-right: 1px solid #DCE5F2;
+  padding: 12px 10px;
+}
+
+.nhan {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6B7380;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 4px 0;
+  font-size: 12px;
+  line-height: 16px;
+  color: #1668C1;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Vùng nội dung chính ===== */
+main {
+  padding: 12px 14px 20px;
+  min-width: 0;
+}
+
+/* Thanh tiêu đề chuyên mục */
+main h2 {
+  margin: 0;
+  padding: 5px 10px;
+  background: #1668C1;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* ===== Bài viết: chữ bên trái, ảnh 140px bên phải ===== */
+.bai {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 9px 0;
+}
+
+.bai + .bai {
+  border-top: 1px dotted #CBD3DF;
+}
+
+.noi-dung-bai {
+  flex: 1;
+  min-width: 0;
+}
+
+.bai h3 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1668C1;
+}
+
+.bai p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.bai img {
+  flex: 0 0 140px;
+  width: 140px;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* ===== Liên kết "Về đầu trang" ===== */
+.ve-dau {
+  margin: 6px 0 24px;
+  text-align: right;
+  font-size: 13px;
+}
+
+.ve-dau a {
+  color: #1668C1;
+}
+
+/* ===== Màn hình nhỏ ===== */
+@media (max-width: 720px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    border-right: 0;
+    border-bottom: 1px solid #DCE5F2;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 18px;
+  }
+
+  main {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bai img {
+    flex-basis: 100px;
+    width: 100px;
+  }
+}
