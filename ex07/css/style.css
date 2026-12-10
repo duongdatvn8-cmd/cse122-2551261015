@@ -1,0 +1,128 @@
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px 40px;
+  background: #EEF0F2;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+}
+
+/* ===== Khung trang ===== */
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Dải tiêu đề chính ===== */
+.khung-km header {
+  background: #C8102E;
+  color: #FFFFFF;
+  padding: 14px;
+  text-align: center;
+}
+
+.khung-km header h1 {
+  margin: 0;
+  font-family: "Open Sans", "Noto Sans", "Segoe UI", Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* ===== Dải tiêu đề phụ ===== */
+.dai-phu {
+  background: #FBE3E8;
+  color: #C8102E;
+  font-family: "Open Sans", "Noto Sans", "Segoe UI", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+}
+
+/* ===== Bố cục 2 cột: 1fr 1px 1fr =====
+   Hàng 1: trống | đường kẻ | sản phẩm + đối tượng
+   Hàng 2: cách thức nhận giải ở cột trái */
+.noi-dung {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  grid-template-areas:
+    ".    ke  sp"
+    "giai .   .";
+}
+
+.cot-sp   { grid-area: sp; }
+.ke-doc   { grid-area: ke; background: #DDDDDD; }
+.cot-giai { grid-area: giai; }
+
+.cot-sp {
+  padding: 16px 20px 14px 18px;
+}
+
+.cot-giai {
+  padding: 26px 20px 26px 18px;
+}
+
+/* ===== Tiêu đề mục ===== */
+.noi-dung h2 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #C8102E;
+}
+
+.noi-dung h2::before {
+  content: "\25A1";   /* ký hiệu ô vuông □ */
+  margin-right: 6px;
+  font-size: 11px;
+}
+
+/* ===== Danh sách ===== */
+.noi-dung ul {
+  margin: 0 0 14px;
+  padding-left: 16px;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.noi-dung li {
+  margin-bottom: 4px;
+}
+
+/* ===== Ảnh sản phẩm nổi góc phải ===== */
+.anh-sp {
+  float: right;
+  width: 153px;
+  height: auto;
+  margin: 0 0 10px 16px;
+}
+
+/* ===== Màn hình nhỏ: xếp 1 cột ===== */
+@media (max-width: 700px) {
+  .noi-dung {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "sp"
+      "ke"
+      "giai";
+  }
+
+  .ke-doc {
+    height: 1px;
+    margin: 0 18px;
+  }
+
+  .cot-giai {
+    padding-top: 20px;
+  }
+}
