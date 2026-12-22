@@ -16,6 +16,10 @@ html {
   }
 }
 
+section {
+  scroll-margin-top: 12px;
+}
+
 body {
   margin: 0;
   padding: 24px 0;
@@ -80,7 +84,7 @@ nav ul {
 nav a {
   display: block;
   padding: 4px 0;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 16px;
   color: #1668C1;
   text-decoration: none;
@@ -141,6 +145,10 @@ main h2 {
   width: 140px;
   height: auto;
   border-radius: 4px;
+}
+
+section:target > h2 {
+  background: #0f4f99;
 }
 
 /* ===== Liên kết "Về đầu trang" ===== */

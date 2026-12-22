@@ -49,15 +49,11 @@ body {
   text-align: center;
 }
 
-/* ===== Bố cục 2 cột: 1fr 1px 1fr =====
-   Hàng 1: trống | đường kẻ | sản phẩm + đối tượng
-   Hàng 2: cách thức nhận giải ở cột trái */
+/* ===== Bố cục 2 cột, có đường kẻ dọc ở giữa ===== */
 .noi-dung {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
-  grid-template-areas:
-    ".    ke  sp"
-    "giai .   .";
+  grid-template-areas: "sp ke giai";
 }
 
 .cot-sp   { grid-area: sp; }

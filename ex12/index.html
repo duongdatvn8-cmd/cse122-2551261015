@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng lịch tờ tra cứu ngày, tháng, năm và thứ trong tuần.">
+  <title>Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="khung-bai">
+    <header class="dau-trang">
+      <p class="nhan-bai">CSE122 · Bài 12</p>
+      <h1>Lịch tờ</h1>
+      <p>Tra cứu thứ trong tuần theo ngày, tháng và năm.</p>
+    </header>
+
+    <section class="to-lich" aria-label="Tờ lịch">
+      <p class="nam" id="nam-hien-thi">2026</p>
+      <p class="thang" id="thang-hien-thi">Tháng 12</p>
+      <p class="ngay" id="ngay-hien-thi">24</p>
+      <p class="thu" id="thu-hien-thi">Thứ Năm</p>
+    </section>
+
+    <p class="loi-chao" id="loi-chao" aria-live="polite"></p>
+
+    <form class="form-lich" id="form-lich">
+      <div class="truong">
+        <label for="ngay">Ngày</label>
+        <input id="ngay" name="ngay" type="number" min="1" max="31" value="24" required>
+      </div>
+      <div class="truong">
+        <label for="thang">Tháng</label>
+        <input id="thang" name="thang" type="number" min="1" max="12" value="12" required>
+      </div>
+      <div class="truong truong-nam">
+        <label for="nam">Năm</label>
+        <input id="nam" name="nam" type="number" min="1" max="9999" value="2026" required>
+      </div>
+      <button type="submit">In lịch</button>
+    </form>
+
+    <p class="thong-bao" id="thong-bao" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

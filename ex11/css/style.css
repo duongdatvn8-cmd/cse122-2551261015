@@ -1,48 +1,63 @@
-/* Nền trang */
+:root {
+  --page-background: #0f172a;
+  --text: #e2e8f0;
+  --muted-text: #94a3b8;
+  --card-background: #1e293b;
+  --focus-ring: #38bdf8;
+}
+
 body {
   margin: 0;
   padding: 40px 20px;
-  background: #0f172a;
-  color: #e2e8f0;
+  background: var(--page-background);
+  color: var(--text);
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Khung chính: rộng 1000px, căn giữa */
 .thu-vien {
-  width: 1000px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
-.thu-vien h1 {
+.dau-trang h1 {
   margin: 0 0 8px;
   text-align: center;
   font-size: 28px;
 }
 
-.thu-vien > p {
+.dau-trang p {
   margin: 0 0 28px;
-  text-align: center;
+  color: var(--muted-text);
   font-size: 14px;
-  color: #94a3b8;
+  text-align: center;
 }
 
-/* Lưới 6 ảnh: 3 cột bằng nhau */
 .luoi-anh {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
-/* Khung từng ảnh: xóa lề mặc định 40px của <figure> */
 figure {
   margin: 0;
-  background: #1e293b;
-  border-radius: 10px;
   overflow: hidden;
+  border-radius: 10px;
+  background: var(--card-background);
+  transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-/* Ảnh: đồng bộ chiều cao, cắt đều, xóa khe hở đáy ảnh */
+figure:hover,
+figure:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+figure:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
 figure img {
   display: block;
   width: 100%;
@@ -52,6 +67,29 @@ figure img {
 
 figcaption {
   padding: 10px 12px;
+  color: var(--text);
   font-size: 13px;
-  color: #e2e8f0;
+}
+
+.chan-trang {
+  margin-top: 24px;
+  color: var(--muted-text);
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 28px 16px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
 }

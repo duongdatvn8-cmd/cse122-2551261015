@@ -1,8 +1,15 @@
 * { box-sizing: border-box; }
 
+:root {
+  --page-background: #FAF3E0;
+  --accent: #E65100;
+  --even-row: #FDF8EF;
+  --row-border: #E0D6C2;
+}
+
 body {
   margin: 0;
-  background: #FAF3E0;
+  background: var(--page-background);
   font-family: "Times New Roman", Times, serif;
   color: #222;
 }
@@ -23,8 +30,24 @@ body {
   height: auto;
 }
 
+figure {
+  margin: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 h1 {
-  color: #E65100;
+  color: var(--accent);
   font-size: 26px;
   text-align: center;
   margin: 0 0 16px;
@@ -34,11 +57,10 @@ table {
   width: 100%;
   background: #FFFFFF;
   border-collapse: collapse;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
 thead th {
-  background: #E65100;
+  background: var(--accent);
   color: #FFFFFF;
   padding: 9px 12px;
   text-align: left;
@@ -46,15 +68,15 @@ thead th {
 
 tbody td {
   padding: 9px 12px;
-  border-bottom: 1px solid #eee3cc;
+  border-bottom: 1px solid var(--row-border);
 }
 
 tbody tr:nth-child(even) {
-  background: #FBF6EA;
+  background: var(--even-row);
 }
 
 .stt {
-  width: 70px;
+  width: 60px;
   text-align: center;
 }
 

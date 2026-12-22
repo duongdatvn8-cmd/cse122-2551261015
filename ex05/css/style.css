@@ -10,6 +10,10 @@ body {
 .bo-cuc-2-cot {
   display: grid;
   grid-template-columns: 220px 1fr;
+  grid-template-areas:
+    "title title"
+    "image content"
+    "footer footer";
   gap: 24px;
   max-width: 820px;
   margin: 24px auto;
@@ -17,17 +21,22 @@ body {
   align-items: center;
 }
 
+.dau-trang { grid-area: title; }
+.cot-trai { grid-area: image; }
+.cot-phai { grid-area: content; }
+.ban-quyen { grid-area: footer; }
+
+.dau-trang h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0;
+}
+
 .cot-trai img {
   display: block;
   width: 100%;
   height: auto;
-}
-
-h1 {
-  color: #C2185B;
-  font-size: 26px;
-  text-align: center;
-  margin: 0 0 22px;
 }
 
 .nhan-muc {
@@ -55,9 +64,18 @@ h1 {
 .ban-quyen {
   text-align: center;
   margin: 0;
+  color: #0000EE;
+  text-decoration: underline;
 }
 
 @media (max-width: 600px) {
-  .bo-cuc-2-cot { grid-template-columns: 1fr; }
+  .bo-cuc-2-cot {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "image"
+      "content"
+      "footer";
+  }
   .cot-trai img { max-width: 220px; margin: 0 auto; }
 }

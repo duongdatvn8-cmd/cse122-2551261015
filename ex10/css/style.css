@@ -1,4 +1,15 @@
-/* ===== Thiết lập chung ===== */
+:root {
+  --page-background: #E8EEF4;
+  --surface: #FFFFFF;
+  --text: #1E293B;
+  --muted-text: #334155;
+  --border: #D5DDE8;
+  --primary: #0f766e;
+  --primary-hover: #0b5e58;
+  --secondary: #e2e8f0;
+  --secondary-hover: #D7DDE7;
+}
+
 *,
 *::before,
 *::after {
@@ -8,27 +19,25 @@
 body {
   margin: 0;
   padding: 40px 16px;
-  background: #E8EEF4;
+  background: var(--page-background);
   font-family: Arial, Helvetica, sans-serif;
-  color: #1E293B;
+  color: var(--text);
 }
 
-/* ===== Khung thẻ Form ===== */
 .the-form {
   width: 660px;
   max-width: 100%;
   margin: 0 auto;
-  background: #FFFFFF;
+  background: var(--surface);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
 }
 
-/* ===== Đầu thẻ Form ===== */
 .the-form header {
   padding: 20px 26px;
-  background: #0f766e;
-  color: #FFFFFF;
+  background: var(--primary);
+  color: var(--surface);
 }
 
 .the-form header h1 {
@@ -42,12 +51,10 @@ body {
   font-size: 14px;
 }
 
-/* ===== Thân form ===== */
 form {
   padding: 26px;
 }
 
-/* Hàng 2 cột: 1fr 1fr, khoảng cách 16px */
 .dong-2-cot {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -61,9 +68,9 @@ form {
 label {
   display: block;
   margin-bottom: 6px;
+  color: var(--muted-text);
   font-size: 13px;
   font-weight: 700;
-  color: #334155;
 }
 
 input[type="text"],
@@ -74,12 +81,12 @@ textarea {
   display: block;
   width: 100%;
   padding: 10px 12px;
-  border: 1px solid #D5DDE8;
+  border: 1px solid var(--border);
   border-radius: 8px;
-  background: #FFFFFF;
+  background: var(--surface);
+  color: var(--text);
   font-family: inherit;
   font-size: 14px;
-  color: #1E293B;
 }
 
 textarea {
@@ -91,11 +98,10 @@ input:focus,
 select:focus,
 textarea:focus {
   outline: none;
-  border-color: #0f766e;
+  border-color: var(--primary);
   box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
 }
 
-/* ===== Ô đồng ý ===== */
 .dong-y {
   display: flex;
   align-items: center;
@@ -107,7 +113,7 @@ textarea:focus {
   width: 16px;
   height: 16px;
   margin: 0;
-  accent-color: #0f766e;
+  accent-color: var(--primary);
 }
 
 .dong-y label {
@@ -116,7 +122,6 @@ textarea:focus {
   font-weight: 400;
 }
 
-/* ===== Nút ===== */
 .nhom-nut {
   display: flex;
   gap: 10px;
@@ -133,29 +138,28 @@ textarea:focus {
 }
 
 .nut-chinh {
-  background: #0f766e;
-  color: #FFFFFF;
+  background: var(--primary);
+  color: var(--surface);
 }
 
 .nut-chinh:hover {
-  background: #0b5e58;
+  background: var(--primary-hover);
 }
 
 .nut-phu {
-  background: #E5E9F0;
-  color: #334155;
+  background: var(--secondary);
+  color: var(--muted-text);
 }
 
 .nut-phu:hover {
-  background: #D7DDE7;
+  background: var(--secondary-hover);
 }
 
 .nut:focus-visible {
-  outline: 2px solid #0f766e;
+  outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
 
-/* ===== Màn hình nhỏ: 1 cột ===== */
 @media (max-width: 560px) {
   .dong-2-cot {
     grid-template-columns: 1fr;
