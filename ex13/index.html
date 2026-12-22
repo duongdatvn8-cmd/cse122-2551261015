@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Đồng hồ điện tử thời gian thực hiển thị bằng ảnh LED.">
+  <title>Đồng hồ điện tử thời gian thực</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="khung-dong-ho">
+    <p class="nhan-bai">CSE122 · Bài 13</p>
+    <h1>Đồng hồ điện tử</h1>
+    <p class="mo-ta">Thời gian hiện tại</p>
+
+    <section class="dong-ho" aria-label="Đồng hồ thời gian thực">
+      <p class="thoi-gian-doc" id="thoi-gian-doc" aria-live="off"></p>
+      <div class="man-hinh" id="man-hinh" aria-hidden="true">
+        <div class="nhom-chu-so" id="gio"></div>
+        <img class="dau-hai-cham" src="images/haicham.gif" alt="">
+        <div class="nhom-chu-so" id="phut"></div>
+        <img class="dau-hai-cham" src="images/haicham.gif" alt="">
+        <div class="nhom-chu-so" id="giay"></div>
+      </div>
+    </section>
+
+    <p class="loi-chao" id="loi-chao" aria-live="polite"></p>
+  </main>
+</body>
+</html>
