@@ -1,0 +1,151 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px 16px;
+  display: grid;
+  place-items: center;
+  background: #eef1f3;
+  color: #263238;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.may-tinh {
+  width: min(100%, 320px);
+  padding: 22px;
+  border-radius: 16px;
+  background: #111827;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.nhan-bai {
+  margin: 0 0 5px;
+  color: #9aa8b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: 21px;
+  text-align: center;
+}
+
+.man-hinh {
+  min-height: 112px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #022c22;
+  color: #4ade80;
+  font-family: Consolas, "Courier New", monospace;
+  text-align: right;
+}
+
+.phep-tinh,
+.ket-qua {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.phep-tinh {
+  min-height: 20px;
+  color: #86efac;
+  font-size: 16px;
+}
+
+.ket-qua {
+  font-size: 34px;
+  line-height: 1.15;
+}
+
+.thong-bao {
+  min-height: 18px;
+  margin: 8px 0;
+  color: #fca5a5;
+  font-size: 12px;
+  text-align: center;
+}
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.nut {
+  min-height: 54px;
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  font: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  transition: filter 120ms ease, transform 120ms ease;
+}
+
+.nut:hover {
+  filter: brightness(1.15);
+}
+
+.nut:active {
+  transform: scale(0.96);
+}
+
+.nut:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 2px;
+}
+
+.nut-so {
+  background: #25313f;
+}
+
+.nut-toan-tu {
+  background: #0d6efd;
+}
+
+.nut-khong {
+  grid-column: span 2;
+}
+
+.nut-xoa {
+  background: #dc2626;
+}
+
+.nut-bang {
+  background: #16a34a;
+}
+
+.goi-y {
+  margin: 14px 0 0;
+  color: #cbd5e1;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 360px) {
+  .may-tinh {
+    padding: 16px;
+  }
+
+  .ban-phim {
+    gap: 7px;
+  }
+
+  .nut {
+    min-height: 48px;
+  }
+}

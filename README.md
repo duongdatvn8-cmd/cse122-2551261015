@@ -15,6 +15,9 @@ Mỗi bài được đặt trong thư mục riêng theo đúng mã bài, từ `e
 
 - `ex01/` đến `ex11/`: các bài thực hành đã hoàn thành.
 - `ex12/`: ứng dụng lịch tờ theo ngày, tháng và năm.
+- `ex13/`: đồng hồ điện tử thời gian thực dùng ảnh LED.
+- `ex14/`: trang chuyên đề sáu kỳ quan thiên nhiên Việt Nam.
+- `ex15/`: máy tính bỏ túi với bàn phím và xử lý biểu thức.
 - Mỗi bài có trang `index.html`; CSS và JavaScript được tách riêng theo đề bài.
 
 ## Cách chạy
