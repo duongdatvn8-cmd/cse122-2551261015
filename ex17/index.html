@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biểu mẫu đăng ký tài khoản với kiểm tra dữ liệu trực tiếp.">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="khung-trang">
+    <form class="the-dang-ky" id="form-dang-ky" novalidate>
+      <header class="dau-trang">
+        <p class="nhan-bai">CSE122 · Bài 17</p>
+        <h1>Đăng ký tài khoản</h1>
+        <p>Tạo tài khoản mới với thông tin hợp lệ.</p>
+      </header>
+
+      <div class="truong">
+        <label for="ho-ten">Họ và tên</label>
+        <input id="ho-ten" name="hoTen" type="text" autocomplete="name" aria-describedby="loi-ho-ten">
+        <p class="thong-bao" id="loi-ho-ten"></p>
+      </div>
+
+      <div class="truong">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="loi-email">
+        <p class="thong-bao" id="loi-email"></p>
+      </div>
+
+      <div class="truong">
+        <label for="mat-khau">Mật khẩu</label>
+        <input id="mat-khau" name="matKhau" type="password" autocomplete="new-password" aria-describedby="loi-mat-khau">
+        <p class="thong-bao" id="loi-mat-khau"></p>
+      </div>
+
+      <div class="truong">
+        <label for="xac-nhan">Xác nhận mật khẩu</label>
+        <input id="xac-nhan" name="xacNhan" type="password" autocomplete="new-password" aria-describedby="loi-xac-nhan">
+        <p class="thong-bao" id="loi-xac-nhan"></p>
+      </div>
+
+      <button class="nut-dang-ky" type="submit">Đăng ký</button>
+      <p class="ket-qua" id="ket-qua" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+</body>
+</html>

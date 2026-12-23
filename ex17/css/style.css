@@ -1,0 +1,142 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 28px 16px;
+  display: grid;
+  place-items: center;
+  background: #fff7ed;
+  color: #3f3f46;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-trang {
+  width: min(100%, 600px);
+}
+
+.the-dang-ky {
+  padding: 28px;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 14px 36px rgba(124, 45, 18, 0.12);
+}
+
+.dau-trang {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.nhan-bai {
+  margin: 0 0 7px;
+  color: #9a3412;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dau-trang h1 {
+  margin: 0;
+  color: #9a3412;
+  font-size: clamp(24px, 5vw, 30px);
+}
+
+.dau-trang > p:last-child {
+  margin: 8px 0 0;
+  color: #78716c;
+  font-size: 14px;
+}
+
+.truong {
+  margin-top: 16px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.truong input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 2px solid #d6d3d1;
+  border-radius: 6px;
+  background: #fff;
+  color: #292524;
+  font: inherit;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.truong input:focus-visible {
+  outline: 3px solid rgba(194, 65, 12, 0.2);
+  outline-offset: 2px;
+}
+
+.truong input.loi {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.truong input.ok {
+  border-color: #16a34a;
+  background: #fff;
+}
+
+.thong-bao {
+  min-height: 18px;
+  margin: 5px 0 0;
+  font-size: 13px;
+}
+
+.thong-bao.loi {
+  color: #dc2626;
+}
+
+.thong-bao.ok {
+  color: #16a34a;
+}
+
+.nut-dang-ky {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #c2410c;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nut-dang-ky:hover {
+  background: #9a3412;
+}
+
+.nut-dang-ky:focus-visible {
+  outline: 3px solid #fb923c;
+  outline-offset: 3px;
+}
+
+.ket-qua {
+  min-height: 20px;
+  margin: 12px 0 0;
+  color: #15803d;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .the-dang-ky {
+    padding: 22px 18px;
+  }
+}
